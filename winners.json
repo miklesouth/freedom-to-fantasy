@@ -25,6 +25,27 @@
         "Baby's Got Dak"
       ],
       "rule": "TE University"
+    },
+    "5": {
+      "winners": [
+        "Zany Rebels"
+      ],
+      "rule": "Monday Night Miracle",
+      "note": "34% of points from MNF, edging Tecmo Superteam's 30%"
+    },
+    "6": {
+      "winners": [
+        "Fallen Star"
+      ],
+      "rule": "David vs. Goliath",
+      "note": "Projected 96.8 to 123.7 vs. Clueless; won 94.62 to 94.56"
+    },
+    "7": {
+      "winners": [
+        "Tecmo Superteam"
+      ],
+      "rule": "Lucky 7s",
+      "note": "106.96 points"
     }
   }
 }

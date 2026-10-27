@@ -148,10 +148,10 @@ const ANCHOR_MS = 1789434900000, WEEK_MS = 604800000, DST_WEEK = 8;
 const openAt = w => ANCHOR_MS + (w-1)*WEEK_MS + (w>=DST_WEEK?3600000:0);
 
 const TEAMS = [
-  ["3Peat Dynasty","Mikle South"],
+  ["Fallen Star","Mikle South"],
   ["Baby's Got Dak","Adam Dent"],
   ["Black Hell Death","Mike Lowe"],
-  ["The Pink Nightmare","Blake Johnson"],
+  ["Zany Rebels","Blake Johnson"],
   ["Clueless","Evan Johnson"],
   ["Dent Bringing Dubs","Bob Dent"],
   ["Tecmo Superteam","Mitch Misbach"],
@@ -172,13 +172,19 @@ function render(){
   let paid = 0, decided = 0;
   const unknown = new Set();
   const rows = [];
+  const claimed = new Map(), descByName = {};
+  Object.entries(results).forEach(([wk, r]) => { if (r && r.rule) claimed.set(r.rule, Number(wk)); });
+  Object.values(spins || {}).forEach(s => { if (s && s.n) descByName[s.n] = s.d || ''; });
 
   for (let w = 1; w <= LAST_WEEK; w++){
     const r = results[w] || {};
     const winners = Array.isArray(r.winners) ? r.winners.filter(Boolean) : [];
-    const spin = spins[w];
-    const ruleName = spin ? spin.n : r.rule;
-    const ruleDesc = spin ? spin.d : '';
+    /* A rule typed in winners.json wins over the spinner, because a late spin
+       gets saved under the week it was spun in, not the week it was for. */
+    let spin = spins[w];
+    if (spin && claimed.has(spin.n) && claimed.get(spin.n) !== w) spin = null;
+    const ruleName = r.rule || (spin ? spin.n : '');
+    const ruleDesc = r.rule ? (descByName[r.rule] || '') : (spin ? spin.d : '');
 
     let ruleCell;
     if (ruleName) ruleCell = `<b>${esc(ruleName)}</b>${ruleDesc ? `<span class="d">${esc(ruleDesc)}</span>` : ''}`;

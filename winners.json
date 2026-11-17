@@ -46,6 +46,20 @@
       ],
       "rule": "Lucky 7s",
       "note": "106.96 points"
+    },
+    "8": {
+      "winners": [
+        "Silence of the Lamb"
+      ],
+      "rule": "No Cigar",
+      "note": "Lost to Tecmo Superteam by less than a point"
+    },
+    "9": {
+      "winners": [
+        "Tecmo Superteam"
+      ],
+      "rule": "Absolute Beatdown",
+      "note": "Beat Fallen Star by more than 33 points"
     }
   }
 }

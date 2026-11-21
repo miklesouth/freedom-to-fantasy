@@ -60,6 +60,13 @@
       ],
       "rule": "Absolute Beatdown",
       "note": "Beat Fallen Star by more than 33 points"
+    },
+    "10": {
+      "winners": [
+        "Dent Bringing Dubs"
+      ],
+      "rule": "Median Man",
+      "note": "Scored 118.58 vs. the 115.45 league average"
     }
   }
 }

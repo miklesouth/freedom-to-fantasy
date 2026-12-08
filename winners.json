@@ -67,6 +67,20 @@
       ],
       "rule": "Median Man",
       "note": "Scored 118.58 vs. the 115.45 league average"
+    },
+    "11": {
+      "winners": [
+        "Zany Rebels"
+      ],
+      "rule": "Waiver Wire",
+      "note": "Picked up Fernando Mendoza, who scored 22.88"
+    },
+    "12": {
+      "winners": [
+        "Black Hell Death"
+      ],
+      "rule": "Exactly as Planned",
+      "note": "Projected 105.8, scored 105.3"
     }
   }
 }

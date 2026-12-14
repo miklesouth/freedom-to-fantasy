@@ -81,6 +81,14 @@
       ],
       "rule": "Exactly as Planned",
       "note": "Projected 105.8, scored 105.3"
+    },
+    "13": {
+      "winners": [
+        "Clueless",
+        "King James Version"
+      ],
+      "rule": "Photo Finish",
+      "note": "Clueless 127.5, King James Version 114.1"
     }
   }
 }
